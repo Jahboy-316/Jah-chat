@@ -1,0 +1,32 @@
+/* index.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+@import "tailwindcss";
+
+
+
+@theme {
+  /* Fonts */
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-heading: 'Plus Jakarta Sans', system-ui, sans-serif;
+
+  /* Backgrounds & Surfaces */
+  --color-chat-bg: #FAFAFA;
+  --color-chat-surface: #FFFFFF;
+  --color-chat-sidebar: #F3F4F6;
+  --color-chat-border: #E5E7EB;
+
+  /* Message Bubbles */
+  --color-bubble-received: #F3F4F6;
+  --color-bubble-sent: #2563EB;
+  --color-bubble-sent-hover: #1D4ED8;
+
+  /* Typography */
+  --color-text-main: #111827;
+  --color-text-muted: #6B7280;
+  --color-text-sent: #FFFFFF;
+
+  /* Accents & Status */
+  --color-accent-badge: #EF4444;
+  --color-status-online: #22C55E;
+}

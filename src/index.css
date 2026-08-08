@@ -1,32 +1,36 @@
 /* index.css */
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
 @import "tailwindcss";
-
 
 
 @theme {
   /* Fonts */
   --font-sans: 'Inter', system-ui, sans-serif;
   --font-heading: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-montserrat: 'Montserrat', system-ui, sans-serif;
 
-  /* Backgrounds & Surfaces */
+  /* Your Original Clean Modern Light Base */
   --color-chat-bg: #FAFAFA;
   --color-chat-surface: #FFFFFF;
   --color-chat-sidebar: #F3F4F6;
   --color-chat-border: #E5E7EB;
+  --color-chat-header: #F1FAEE;
 
-  /* Message Bubbles */
   --color-bubble-received: #F3F4F6;
   --color-bubble-sent: #2563EB;
   --color-bubble-sent-hover: #1D4ED8;
 
-  /* Typography */
   --color-text-main: #111827;
   --color-text-muted: #6B7280;
   --color-text-sent: #FFFFFF;
 
-  /* Accents & Status */
   --color-accent-badge: #EF4444;
   --color-status-online: #22C55E;
+
+  /* New Vibrant Accent Colors (For Buttons, Highlights, & Action Items) */
+  --color-vibrant-indigo: #6366F1;   /* Primary Action Buttons */
+  --color-vibrant-purple: #A855F7;   /* Secondary / Web3 Buttons */
+  --color-vibrant-pink: #EC4899;     /* Notification Badges / Hearts */
+  --color-vibrant-cyan: #06B6D4;     /* Active States / Glowing Rings */
+  --color-vibrant-amber: #F59E0B;    /* Warnings / Stars / Highlights */
 }
